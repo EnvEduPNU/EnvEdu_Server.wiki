@@ -1,12 +1,14 @@
 ## Branches
 * `main` : 실제로 작동하고 있는 버전, CI/CD 대상 브랜치
 * `develop` : 개발 단계에서 각 feature 브랜치가 합쳐지는 브랜치, 각 feature에서 날린 PR은 최소 한 명의 리뷰 후 merge 될 수 있음
-* `feature` : 각 기능 별로 생성하는 브랜치, develop에 merge 후 삭제, ex. feature/{issue number}/{feature name}
+* `feature` : 각 기능 별로 생성하는 브랜치, develop에 merge 후 삭제, ex. feature/{issue number}/{feature name}/{collaborator name}
 
 ## Flow
 * 각 collaborator는 fork로 분기해 작업
-* 매주 금요일 develop 브랜치를 main 브랜치로 merge, 1주일 동안 자신이 진행할 개발 일정 backlog 작성
+* 매주 금요일 develop 브랜치를 main 브랜치로 merge, 1주일 동안 자신이 진행할 개발 일정 backlog 작성 및 각 backlog 이슈에 해당하는 브랜치 생성
 * 매일 오후 9시에 collaborator는 feature 브랜치에서 develop 브랜치로 전송한 PR을 리뷰하고 승인하는 scrum 진행
+* develop 브랜치가 업데이트 되면 fetch-rebase 이용해 local 저장소 업데이트
+* 참고 : [참고](https://github.com/code-squad/codesquad-docs/blob/main/codereview/README.md)
 
 ## Commit
 * ex. #{issue number}-{type}/{commit message}
