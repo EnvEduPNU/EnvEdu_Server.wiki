@@ -23,6 +23,9 @@
   * `env` : 프로젝트 환경 설정과 관련된 경우
 
 ## PR
-* todo
-
-
+* origin -> upstream feature 
+  * todo
+* feature -> develop
+  * todo
+* develop -> main
+  * todo
