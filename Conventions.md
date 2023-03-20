@@ -23,9 +23,14 @@
   * `env` : 프로젝트 환경 설정과 관련된 경우
 
 ## PR
-* origin -> upstream feature 
-  * todo
-* feature -> develop
-  * todo
-* develop -> main
-  * todo
+* `origin` -> `upstream feature`
+  * free
+* `feature` -> `develop`
+  * title: feature 브랜치 이름
+  * content:
+    * 구현 및 수정한 기능 요약
+    * 작업하며 발생했던 문제
+    * 문제의 원인과 해결 방법
+* `develop` -> `main`
+  * title: 현재 날짜(yyyy/mm/dd)
+  * content: 추가 및 수정한 기능 - {담당자 username}
