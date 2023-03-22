@@ -25,8 +25,6 @@
   * `add` : 코드 또는 파일을 추가하는 경우
 
 ## PR
-* `origin` -> `upstream feature`
-  * free
 * `feature` -> `develop`
   * title: feature 브랜치 이름
   * content:
