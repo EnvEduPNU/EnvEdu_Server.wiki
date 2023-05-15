@@ -35,3 +35,6 @@
 * `develop` -> `main`
   * title: 현재 날짜(yyyy/mm/dd)
   * content: 추가 및 수정한 기능 - {담당자 username}
+* 편의상 local -> remote -> upstream 과정을 거치지 않고 local에서 바로 git push upstream ${branch_name} 으로 바로 upstream으로 push
+  * 해당 명령어 수행 시 upstream에 동일한 이름의 브랜치 생성됨
+  * 해당 방법을 통해 upstream github에 표시되는 불필요한 commit을 없앨 수 있음
