@@ -38,3 +38,19 @@
 * 편의상 local -> remote -> upstream 과정을 거치지 않고 local에서 바로 git push upstream ${branch_name} 으로 바로 upstream으로 push
   * 해당 명령어 수행 시 upstream에 동일한 이름의 브랜치 생성됨
   * 해당 방법을 통해 upstream github에 표시되는 불필요한 commit을 없앨 수 있음
+
+## Guide
+1. EnvEduPNU에서 본인 github으로 fork
+2. 본인 PC에서 git clone https://github.com/${본인 레포지토리}/${프로젝트}.git ex. git clone https://github.com/201724554/EnvEdu_Server.git
+3. 본인 PC에서 git add remote -t develop upstream https://github.com/EnvEduPNU/${프로젝트}.git
+4. 작업 시, EnvEduPNU의 프로젝트 레포지토리에 이슈 생성
+5. 로컬에서 main 브랜치에 위치한 상태로 git checkout -b feature/${생성한 이슈 번호}/${작업에 대한 간단한 묘사(CamelCase)/${본인 깃허브 아이디} 실행해 브랜치 생성
+6. 작업, 커밋 단위 크지 않게
+7. git push upstream ${생성한 브랜치 이름}
+8. PR 날리기(#PR 참고)  
+9. 리뷰 후 develop 브랜치로 merge
+10. merge 완료 되면 로컬에서 git switch main 실행해 main 브랜치로 복귀
+11. git fetch upstream develop 실행해 develop 브랜치에 merge된 내용 가져오기
+12. git rebase upstream/develop으로 로컬의 develop 브랜치와 upstream develop 동기화
+13. git branch -D ${생성한 브랜치 이름}으로 작업 브랜치 제거
+14. 4로 이동해 반복
